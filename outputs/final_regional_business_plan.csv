@@ -1,0 +1,6 @@
+Region,Average Daily Staff,Peak Daily Staff,Minimum Daily Staff,Forecasted Orders,Safety Stock (15%),Total Inventory Required
+Central,9.4,11,8,16749,2513,19262
+East,9.0,11,7,16035,2406,18441
+North,11.9,14,10,21098,3165,24263
+South,11.0,13,9,19791,2969,22760
+West,13.0,18,9,23619,3543,27162
